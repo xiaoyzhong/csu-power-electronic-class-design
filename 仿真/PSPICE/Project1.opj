@@ -1,0 +1,194 @@
+(ExpressProject "Project1"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "23.1-2024 S001-[12/20/25]")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File
+         "D:\program_files\Cadence\PSpiceTI\tools\capture\library\pspice\analog.olb"
+        (DisplayName
+           "D:\program_files\Cadence\PSpiceTI\tools\capture\library\pspice\analog.olb")
+        (Type "Schematic Library"))
+      (File
+         "D:\program_files\Cadence\PSpiceTI\tools\capture\library\pspice\breakout.olb"
+        (DisplayName
+           "D:\program_files\Cadence\PSpiceTI\tools\capture\library\pspice\breakout.olb")
+        (Type "Schematic Library"))
+      (File
+         "D:\program_files\Cadence\PSpiceTI\tools\capture\library\pspice\source.olb"
+        (DisplayName
+           "D:\program_files\Cadence\PSpiceTI\tools\capture\library\pspice\source.olb")
+        (Type "Schematic Library"))
+      (File
+         "D:\program_files\Cadence\PSpiceTI\tools\capture\library\pspice\special.olb"
+        (DisplayName
+           "D:\program_files\Cadence\PSpiceTI\tools\capture\library\pspice\special.olb")
+        (Type "Schematic Library"))
+      (File ".\model\ir2110.olb"
+        (Type "Schematic Library")))
+    (NoModify)
+    (File "project1.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (ANNOTATE_Scope "0")
+    (ANNOTATE_Mode "1")
+    (ANNOTATE_Action "1")
+    (ANNOTATE_Reset_References_to_1 "FALSE")
+    (ANNOTATE_No_Page_Number_Change "TRUE")
+    (ANNOTATE_Property_Combine "{Value}{Source Package}")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (PSPICE_Regenerate_Netlist_Flag "FALSE"))
+  (Folder "Layout")
+  (Folder "Outputs"
+    (File ".\project1-pspicefiles\schematic1\schematic1.net"
+      (Type "Report")))
+  (Folder "PSpice Resources"
+    (Folder "Model Libraries"
+      (Sort User)
+      (File
+         "Model\IR2110.lib"
+        (Type "PSpiceLibrary")
+        (DisplayName
+           "Model\IR2110.lib")))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User))
+    (Folder "Simulation Profiles"
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\project1-pspicefiles\schematic1\bias.sim"
+        (DisplayName "SCHEMATIC1-bias")
+        (Type "PSpice Profile"))
+      (ActiveProfile ".\project1-pspicefiles\schematic1\test.sim")
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\project1-pspicefiles\schematic1\test.sim"
+        (DisplayName "SCHEMATIC1-test")
+        (Type "PSpice Profile"))))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (PartMRUSelector
+    (VPULSE
+      (FullPartName "VPULSE.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\SOURCE.OLB")
+      (DeviceIndex "0"))
+    (VDC
+      (FullPartName "VDC.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\SOURCE.OLB")
+      (DeviceIndex "0"))
+    (Dbreak
+      (FullPartName "Dbreak.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\BREAKOUT.OLB")
+      (DeviceIndex "0"))
+    (10MQ060N
+      (FullPartName "10MQ060N.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\CDN_PSP_TIPSPICE.OLB")
+      (DeviceIndex "0"))
+    (1n752/ON
+      (FullPartName "1n752/ON.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\CDN_PSP_TIPSPICE.OLB")
+      (DeviceIndex "0"))
+    (0
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (L
+      (FullPartName "L.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\ANALOG.OLB")
+      (DeviceIndex "0"))
+    (R
+      (FullPartName "R.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\ANALOG.OLB")
+      (DeviceIndex "0"))
+    (C
+      (FullPartName "C.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\ANALOG.OLB")
+      (DeviceIndex "0"))
+    (IR2110
+      (FullPartName "IR2110.Normal")
+      (LibraryName "E:\电力电子课程设计\仿真\PSPICE\MODEL\IR2110.OLB")
+      (DeviceIndex "0"))
+    (BZX84C30/ZTX
+      (FullPartName "BZX84C30/ZTX.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\CDN_PSP_TIPSPICE.OLB")
+      (DeviceIndex "0"))
+    (BZX84C7V5/PLP
+      (FullPartName "BZX84C7V5/PLP.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\CDN_PSP_TIPSPICE.OLB")
+      (DeviceIndex "0"))
+    (TVS1400DRV_TRANS
+      (FullPartName "TVS1400DRV_TRANS.Normal")
+      (LibraryName "C:\CDS_SPB_HOME\CDSSETUP\PSPTILIBDIR\TVS1400DRV_TRANS.OLB")
+      (DeviceIndex "0"))
+    (TSM36A
+      (FullPartName "TSM36A.Normal")
+      (LibraryName "C:\CDS_SPB_HOME\CDSSETUP\PSPTILIBDIR\TSM36A.OLB")
+      (DeviceIndex "0"))
+    (DbreakZ
+      (FullPartName "DbreakZ.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\BREAKOUT.OLB")
+      (DeviceIndex "0"))
+    (bzx84c6v8/ON
+      (FullPartName "bzx84c6v8/ON.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\CDN_PSP_TIPSPICE.OLB")
+      (DeviceIndex "0"))
+    (BZX84C43/ZTX
+      (FullPartName "BZX84C43/ZTX.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\CDN_PSP_TIPSPICE.OLB")
+      (DeviceIndex "0"))
+    (1n5231/ON
+      (FullPartName "1n5231/ON.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\CDN_PSP_TIPSPICE.OLB")
+      (DeviceIndex "0"))
+    (IRF640
+      (FullPartName "IRF640.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\CDN_PSP_TIPSPICE.OLB")
+      (DeviceIndex "0"))
+    (ADC10break
+      (FullPartName "ADC10break.Normal")
+      (LibraryName
+         "D:\PROGRAM_FILES\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\BREAKOUT.OLB")
+      (DeviceIndex "0"))
+    (VSTIM
+      (FullPartName "VSTIM.Normal")
+      (LibraryName "..\..\LIBRARY\PSPICE\SOURCSTM.OLB")
+      (DeviceIndex "0")))
+  (LastUsedLibraryBrowseDirectory "E:\电力电子课程设计\仿真\PSPICE\Model")
+  (MPSSessionName "PSpice")
+  (Folder "Logs")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Outputs")
+      (Select "Layout"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 726"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 5 28 5 1055 28 748")
+        (Scroll "-53 -5")
+        (Zoom "94")
+        (Occurrence "/"))
+      (Path "E:\电力电子课程设计\仿真\PSPICE\PROJECT1.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE1"))))

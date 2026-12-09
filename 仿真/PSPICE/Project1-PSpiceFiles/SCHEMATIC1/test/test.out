@@ -1,0 +1,299 @@
+
+**** 12/20/25 17:48:58 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-test"  [ E:\电力电子课程设计\仿真\PSPICE\project1-pspicefiles\schematic1\test.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "test.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../Model/IR2110.lib" 
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 20ms 0 100ns 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source PROJECT1
+X_U1         N16052 N16048 0 N15257 N16060 N15905 N15422 N15307 N15319 N15269
++  N16056 IR2110 
+C_C1         N15269 N15257  100n  TC=0,0 
+C_C2         N15307 N15319  22u  TC=0,0 
+D_D4         N15422 N15307 10MQ060N 
+V_V1         N15422 0 15Vdc
+V_V2         N15905 0  
++PULSE 0 15V 0 
+
+**** RESUMING test.cir ****
+.END
+
+WARNING(ORPSIM-15676): LAMBDA for MOSFET model X_U1.X_GD_TEMPLATE.X_HO_STAGE.IR2110_HO_PMOS is unusually large and might cause non-convergence
+
+WARNING(ORPSIM-15676): LAMBDA for MOSFET model X_U1.X_GD_TEMPLATE.X_HO_STAGE.IR2110_HO_NMOS is unusually large and might cause non-convergence
+
+WARNING(ORPSIM-15676): LAMBDA for MOSFET model X_U1.X_GD_TEMPLATE.X_LO_STAGE.IR2110_LO_PMOS is unusually large and might cause non-convergence
+
+WARNING(ORPSIM-15676): LAMBDA for MOSFET model X_U1.X_GD_TEMPLATE.X_LO_STAGE.IR2110_LO_NMOS is unusually large and might cause non-convergence
+
+**** 12/20/25 17:48:58 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-test"  [ E:\电力电子课程设计\仿真\PSPICE\project1-pspicefiles\schematic1\test.sim ] 
+
+
+ ****     MOSFET MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_GD_TEMPLATE.X_HO_STAGE.IR2110_HO_PMOS 
+               PMOS            
+       LEVEL    1            
+           L    1.000000E-06 
+           W    1.000000E-03 
+         VTO   -1            
+          KP    4.300000E-06 
+       GAMMA    0            
+         PHI     .6          
+      LAMBDA     .86         
+          RD     .01         
+          RS     .01         
+          RG   10            
+          RB    1            
+          IS   10.000000E-15 
+          JS    0            
+          PB     .8          
+        PBSW     .8          
+          CJ    0            
+        CJSW    0            
+        CGSO  100.000000E-12 
+        CGDO    0            
+        CGBO    0            
+         TOX    0            
+          XJ    0            
+       UCRIT   10.000000E+03 
+      DIOMOD    1            
+         VFB    0            
+        LETA    0            
+        WETA    0            
+          U0    0            
+        TEMP    0            
+         VDD    5            
+       XPART    0            
+
+
+               X_U1.X_GD_TEMPLATE.X_HO_STAGE.IR2110_HO_NMOS 
+               NMOS            
+       LEVEL    1            
+           L    1.000000E-06 
+           W    1.000000E-03 
+         VTO    1            
+          KP   40.000000E-06 
+       GAMMA    0            
+         PHI     .6          
+      LAMBDA     .88         
+          RD     .01         
+          RS     .01         
+          RG   10            
+          RB    1            
+          IS   10.000000E-15 
+          JS    0            
+          PB     .8          
+        PBSW     .8          
+          CJ    0            
+        CJSW    0            
+        CGSO  100.000000E-12 
+        CGDO    0            
+        CGBO    0            
+         TOX    0            
+          XJ    0            
+       UCRIT   10.000000E+03 
+      DIOMOD    1            
+         VFB    0            
+        LETA    0            
+        WETA    0            
+          U0    0            
+        TEMP    0            
+         VDD    5            
+       XPART    0            
+
+
+               X_U1.X_GD_TEMPLATE.X_LO_STAGE.IR2110_LO_PMOS 
+               PMOS            
+       LEVEL    1            
+           L    1.000000E-06 
+           W    1.000000E-03 
+         VTO   -1            
+          KP    4.300000E-06 
+       GAMMA    0            
+         PHI     .6          
+      LAMBDA     .86         
+          RD     .01         
+          RS     .01         
+          RG   10            
+          RB    1            
+          IS   10.000000E-15 
+          JS    0            
+          PB     .8          
+        PBSW     .8          
+          CJ    0            
+        CJSW    0            
+        CGSO  100.000000E-12 
+        CGDO    0            
+        CGBO    0            
+         TOX    0            
+          XJ    0            
+       UCRIT   10.000000E+03 
+      DIOMOD    1            
+         VFB    0            
+        LETA    0            
+        WETA    0            
+          U0    0            
+        TEMP    0            
+         VDD    5            
+       XPART    0            
+
+
+               X_U1.X_GD_TEMPLATE.X_LO_STAGE.IR2110_LO_NMOS 
+               NMOS            
+       LEVEL    1            
+           L    1.000000E-06 
+           W    1.000000E-03 
+         VTO    1            
+          KP   40.000000E-06 
+       GAMMA    0            
+         PHI     .6          
+      LAMBDA     .88         
+          RD     .01         
+          RS     .01         
+          RG   10            
+          RB    1            
+          IS   10.000000E-15 
+          JS    0            
+          PB     .8          
+        PBSW     .8          
+          CJ    0            
+        CJSW    0            
+        CGSO  100.000000E-12 
+        CGDO    0            
+        CGBO    0            
+         TOX    0            
+          XJ    0            
+       UCRIT   10.000000E+03 
+      DIOMOD    1            
+         VFB    0            
+        LETA    0            
+        WETA    0            
+          U0    0            
+        TEMP    0            
+         VDD    5            
+       XPART    0            
+
+
+**** 12/20/25 17:48:58 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-test"  [ E:\电力电子课程设计\仿真\PSPICE\project1-pspicefiles\schematic1\test.sim ] 
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_GD_TEMPLATE.X_DEADTIME.IR2110_DT_SW 
+         RON    1            
+        ROFF  100.000000E+06 
+         VON     .8          
+        VOFF     .2          
+
+
+INFO(ORPSIM-16627): The following imported models were detected in the design: X_U1.X_GD_TEMPLATE.X_HO_STAGE.IR2110_HO_NMOS(IR2110.lib), X_U1.X_GD_TEMPLATE.X_HO_STAGE.IR2110_HO_PMOS(IR2110.lib), X_U1.X_GD_TEMPLATE.X_LO_STAGE.IR2110_LO_NMOS(IR2110.lib), X_U1.X_GD_TEMPLATE.X_LO_STAGE.IR2110_LO_PMOS(IR2110.lib)
+
+ERROR(ORPSIM-16583): More than one imported model containing transistors or diodes is detected. To simulate this circuit, a minimum of 1 and a maximum of 4 traces are required. Reduce the number of traces and simulate again.
+
+
+ABORTING SIMULATION
+**** 12/20/25 17:48:58 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-test"  [ E:\电力电子课程设计\仿真\PSPICE\project1-pspicefiles\schematic1\test.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+Node counts:
+  Top level (NUNODS)                =           7
+  External (NCNODS)                 =         136
+  Total (NUMNOD)                    =         153
+
+Total device count (NUMEL)          =         229
+  Capacitors (C)                    =          58
+  Diodes (D)                        =           1
+  VCVS (E)                          =          79
+  VCCS (G)                          =          14
+  MosFETs (M)                       =           4
+  Resistors (R)                     =          69
+  VSwitches (S)                     =           2
+  Voltage Sources (V)               =           2
+
+Number of subcircuits (X)           =          71
+
+Matrix statistics:
+  Matrix size (NSTOP)               =         234
+  Initial no. elements (NTTAR)      =         624
+  No. elements w/ fillin (NTTBR)    =         624
+  No. fillins (IFILL)               =           0
+  No. overflows (NTTOV)             =           0
+  No. LU operations (IOPS)          =           0
+  Percent sparsity (PERSPA)         =      98.860
+
+Analysis statistics:
+  No. total time points (NUMTTP)    =           0
+  No. rejected time points (NUMRTP) =           0
+  No. iterations (NUMNIT)           =           0
+
+Load Threads                        =           1
+
+Runtime statistics:                       Seconds      Iterations
+  Matrix load                       =        0.00
+  Matrix solution                   =        0.00               1
+  Readin                            =         .59
+  General setup                     =         .05
+  CMI setup                     =        0.00
+  Setup                             =        0.00
+  DC sweep                          =        0.00               0
+  Bias point                        =        0.00               0
+  AC and noise                      =        0.00               0
+  Total transient analysis          =        0.00
+  Output                            =        0.00
+  Overhead                          =         .06
+  Total job time (using Solver 1)   =         .64
+
